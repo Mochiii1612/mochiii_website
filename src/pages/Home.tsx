@@ -21,6 +21,7 @@ import HeroLotus from '../components/HeroLotus';
 import ProviderLogos from '../components/ProviderLogos';
 import {
   DOCS_URL,
+  GITHUB_URL,
   INSTALL_COMMAND,
   MARKETPLACE_URL,
   NODE_REQUIREMENT,
@@ -180,6 +181,11 @@ export default function Home() {
           <li>{PROVIDERS.length} model providers or a local model</li>
           <li>
             <Link to="/mcp">{MCP_VERIFIED} verified MCP servers</Link>
+          </li>
+          <li>
+            <a href={GITHUB_URL} rel="noreferrer noopener" target="_blank">
+              Open source, Apache-2.0
+            </a>
           </li>
         </ul>
       </section>

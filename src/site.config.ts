@@ -26,11 +26,18 @@ export const MARKETPLACE_URL = 'https://marketplace.visualstudio.com/items?itemN
 export const VSCODE_INSTALL_COMMAND = 'code --install-extension MochiiiAIAgent.mochiii-vscode';
 
 /**
- * Footer social links. An icon is drawn only for an entry whose url is set,
- * so a new channel is one line here. No GitHub entry: the site links to no
- * GitHub page.
+ * The source code. Mochiii is open source under Apache-2.0, so the nav and the
+ * footer link here, and the nav shows the repository's star count.
  */
-export const SOCIAL_LINKS: ReadonlyArray<{ name: 'LinkedIn' | 'X' | 'Reddit' | 'Discord'; url: string }> = [
+export const GITHUB_REPO = 'Rav-2007/Mochiii';
+export const GITHUB_URL = `https://github.com/${GITHUB_REPO}`;
+
+/**
+ * Footer social links. An icon is drawn only for an entry whose url is set,
+ * so a new channel is one line here.
+ */
+export const SOCIAL_LINKS: ReadonlyArray<{ name: 'GitHub' | 'LinkedIn' | 'X' | 'Reddit' | 'Discord'; url: string }> = [
+  { name: 'GitHub', url: GITHUB_URL },
   { name: 'LinkedIn', url: '' },
   { name: 'X', url: 'https://x.com/mochiiiaiagent' },
   { name: 'Reddit', url: '' },

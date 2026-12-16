@@ -4,7 +4,8 @@ import { Menu, X } from 'lucide-react';
 import InstallMenu from './InstallMenu';
 import { INSTALL_ITEMS } from '../installItems';
 import SocialLinks from './SocialLinks';
-import { DOCS_URL } from '../site.config';
+import GitHubStars from './GitHubStars';
+import { DOCS_URL, GITHUB_URL } from '../site.config';
 import { usePageMeta } from '../pageMeta';
 import lotusMark from '../assets/lotus-mark.png';
 
@@ -100,9 +101,10 @@ export default function Layout({ children }: LayoutProps) {
         <div className="nav-inner">
           <Brand />
 
-          {/* Wide screens: the links and the Install menu */}
+          {/* Wide screens: the links, the GitHub button and the Install menu */}
           <div className="nav-links">
             <NavItems className="nav-link" />
+            <GitHubStars />
             <InstallMenu />
           </div>
 
@@ -128,6 +130,9 @@ export default function Layout({ children }: LayoutProps) {
         {panelOpen && (
           <div id="nav-panel" className="nav-panel">
             <NavItems className="nav-panel-link" />
+            <a href={GITHUB_URL} className="nav-panel-link" rel="noreferrer noopener" target="_blank">
+              GitHub <span className="nav-panel-detail">The source code, Apache-2.0</span>
+            </a>
             <div className="nav-panel-install">
               <span className="nav-panel-heading">Install</span>
               {INSTALL_ITEMS.map((item) =>
