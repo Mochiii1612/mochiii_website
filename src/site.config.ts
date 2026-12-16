@@ -1,6 +1,12 @@
 /** Everything on the site that goes stale when a release ships lives here. */
-/** Current releases, and the rule between them (core clients/vscode/README.md, Requirements). */
-export const VERSIONS = { terminal: '1.6.1', extension: '1.0.1' } as const;
+/**
+ * Current releases: the terminal app on npm, the extension on the VS Code
+ * Marketplace (check both before changing). extensionNeedsTerminal is the rule
+ * between them: the oldest terminal app the extension's chat memory works with
+ * (core clients/vscode/README.md, Requirements).
+ */
+export const VERSIONS = { terminal: '1.6.3', extension: '1.0.1', extensionNeedsTerminal: '1.6.1' } as const;
+export const GITHUB_ISSUES_URL = 'https://github.com/Rav-2007/Mochiii/issues';
 
 /** The terminal app, installed with npm. */
 export const INSTALL_COMMAND = 'npm install -g mochiii';

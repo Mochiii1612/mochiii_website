@@ -39,13 +39,6 @@
 .nav-brand:hover .brand-mark { transform: scale(1.06); }
 .brand-name { font-family: 'Inter', sans-serif; font-size: 1.25rem; font-weight: 800; color: #151515; letter-spacing: -0.02em; }
 
-/* "Beta" beside the name, on every page */
-.beta-pill {
-  font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.5;
-  padding: 1px 8px; border-radius: 999px;
-  color: var(--accent-primary); background: rgba(194,67,107,0.07); border: 1px solid rgba(194,67,107,0.28);
-}
-
 .nav-links { display: flex; align-items: center; gap: 6px; }
 
 .nav-link {

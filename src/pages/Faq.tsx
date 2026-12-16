@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { DOCS_URL, GITHUB_URL, PROVIDERS, SUPPORT_EMAIL, VERSIONS } from '../site.config';
+import { DOCS_URL, GITHUB_ISSUES_URL, GITHUB_URL, PROVIDERS, SUPPORT_EMAIL, VERSIONS } from '../site.config';
 import '../Support.css';
 
 interface Item {
@@ -15,11 +15,19 @@ const GROUPS: { title: string; items: Item[] }[] = [
     title: 'Getting started',
     items: [
       {
-        q: 'What does beta mean?',
+        q: 'Where do I report a bug?',
         a: (
           <>
-            Mochiii works and is used daily, but some features and docs are still being finished. Expect changes between
-            versions. Please report bugs to <a href={`mailto:${SUPPORT_EMAIL}`} className="inline-link">{SUPPORT_EMAIL}</a>.
+            Open an issue on{' '}
+            <a href={GITHUB_ISSUES_URL} className="inline-link" rel="noreferrer noopener" target="_blank">
+              GitHub
+            </a>
+            , or email <a href={`mailto:${SUPPORT_EMAIL}`} className="inline-link">{SUPPORT_EMAIL}</a>. Say which client
+            and version you use, what you did and what happened. Security problems go to the address on the{' '}
+            <Link to="/support" className="inline-link">
+              Support page
+            </Link>
+            , not to an issue.
           </>
         ),
       },
@@ -170,7 +178,7 @@ const GROUPS: { title: string; items: Item[] }[] = [
           <>
             The terminal app and the VS Code extension keep chat memory in one file, and an older version can't use it once
             a newer one has upgraded it. VS Code extension {VERSIONS.extension} works with terminal app{' '}
-            {VERSIONS.terminal} or later: update the terminal app first, run <code>mochiii -stop</code> in each folder you
+            {VERSIONS.extensionNeedsTerminal} or later: update the terminal app first, run <code>mochiii -stop</code> in each folder you
             use it in, then reload VS Code.
           </>
         ),

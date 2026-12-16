@@ -24,10 +24,9 @@ const NAV: ReadonlyArray<{ label: string; to?: string; href?: string }> = [
 
 function Brand() {
   return (
-    <Link to="/" className="nav-brand" aria-label="Mochiii (beta), home">
+    <Link to="/" className="nav-brand" aria-label="Mochiii, home">
       <img src={lotusMark} alt="" width={32} height={32} className="brand-mark" />
       <span className="brand-name">Mochiii</span>
-      <span className="beta-pill">Beta</span>
     </Link>
   );
 }

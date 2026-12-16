@@ -144,7 +144,7 @@ export default function Home() {
         <div className="hero-layout">
           <div className="hero-copy">
             <div className="hero-badge animate-fade">
-              <span>Beta · Terminal app + VS Code extension</span>
+              <span>Open source · Terminal app + VS Code extension</span>
             </div>
 
             <h1 className="hero-title">
@@ -407,8 +407,8 @@ export default function Home() {
             {PLATFORMS.vscode} {PLATFORMS.note}
           </p>
           <p>
-            Using both? VS Code extension {VERSIONS.extension} works with terminal app {VERSIONS.terminal} or later.
-            Update the terminal app first.
+            Latest: terminal app {VERSIONS.terminal} and VS Code extension {VERSIONS.extension}. Using both? The extension
+            works with terminal app {VERSIONS.extensionNeedsTerminal} or later; update the terminal app first.
           </p>
         </Reveal>
       </section>
