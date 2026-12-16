@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { DOCS_URL, PROVIDERS, SUPPORT_EMAIL, VERSIONS } from '../site.config';
+import { DOCS_URL, GITHUB_URL, PROVIDERS, SUPPORT_EMAIL, VERSIONS } from '../site.config';
 import '../Support.css';
 
 interface Item {
@@ -70,7 +70,16 @@ const GROUPS: { title: string; items: Item[] }[] = [
       },
       {
         q: 'Is Mochiii open source?',
-        a: <>No. Mochiii is proprietary, all rights reserved. Versions already published under Apache-2.0 keep that licence.</>,
+        a: (
+          <>
+            Yes, under the Apache License 2.0. The code for the terminal app, the VS Code extension and everything they
+            run is on{' '}
+            <a className="inline-link" href={GITHUB_URL} rel="noreferrer noopener" target="_blank">
+              GitHub
+            </a>
+            , and contributions are welcome there.
+          </>
+        ),
       },
     ],
   },

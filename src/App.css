@@ -74,6 +74,18 @@
 .nav-cta:hover { background: #000; box-shadow: 0 8px 20px rgba(0,0,0,0.2); transform: translateY(-1px); }
 .nav-cta:focus-visible { outline: 2px solid #C2436B; outline-offset: 2px; }
 
+/* GitHub button: the mark and the star count, outlined beside the dark Install pill */
+.nav-github {
+  display: flex; align-items: center; gap: 7px; margin-left: 6px;
+  padding: 8px 12px; border-radius: 10px;
+  border: 1.5px solid rgba(0,0,0,0.12); background: #fff; color: #18181b;
+  font-size: 0.85rem; font-weight: 600; font-variant-numeric: tabular-nums;
+  transition: border-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.nav-github:hover { border-color: rgba(194,67,107,0.45); color: #C2436B; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+.nav-github:focus-visible { outline: 2px solid #C2436B; outline-offset: 2px; }
+.nav-github svg { flex-shrink: 0; }
+
 /* "Install" menu: VS Code or npm */
 .nav-install { position: relative; margin-left: 6px; }
 .nav-install-chevron { transition: transform 0.2s ease; }
